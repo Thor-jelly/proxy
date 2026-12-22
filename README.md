@@ -49,7 +49,7 @@ Win：clash for verge
 
 ## ~~[速蛙](https://i.9cvbx.top/hVl4) v1 一年57一个月15g流量 需要抢 年付备用很不错  已跑路~~
 
-## [prpr](https://prpr.96110.cn.com/aff.php?aff=10276)  10块50g一个月当备用很不错，或者15块300g一个月 最近一直被打放弃了
+## [prpr](https://prpr.96110.cn.com/aff/ed41f7c6966f40b7)  10块50g一个月当备用很不错，或者15块300g一个月 最近一直被打放弃了
     
 ## [薯条](https://sgi.anycast.gay/auth/register?code=4qIV)
     涨价，性价比低了
