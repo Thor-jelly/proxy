@@ -26,7 +26,7 @@ Win：clash for verge
 
 ## [顶级机场](https://xn--mes358a9urctx.com/#/register?code=JLHENpnG)
    备用机场 年付16块 200G每月 或者 12块 200G流量，我买的永久流量 当备用  
-   优惠码：ZQ
+   优惠码：Christmas Day    截止时间：2027/01/04 23:59
    
 ### ~~[xfss](https://xfltd.org/#/register?code=wvZkUq0Y)~~
    不再推荐有点贵 涨价了，月付7 150G每月 或 24块120G流量 据说还要涨价 不再推荐 性价比不高  
